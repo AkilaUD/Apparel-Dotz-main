@@ -1,0 +1,370 @@
+@page "/talent"
+
+<PageTitle>Talent Database - Find Skilled Apparel Professionals</PageTitle>
+
+<!-- Hero Section -->
+<section class="talent-hero">
+    <div class="container">
+        <div class="talent-hero-content">
+            <h1 class="page-title">Apparel Talent Database</h1>
+            <p class="page-subtitle">Find skilled professionals and connect with top talent in the apparel industry</p>
+            
+            <!-- Talent Search Bar -->
+            <div class="talent-search-container">
+                <div class="talent-search-box">
+                    <input type="text" placeholder="Search by skills, experience, or designation" class="talent-search-input" />
+                    <select class="specialization-select">
+                        <option>All Specializations</option>
+                        <option>Production Management</option>
+                        <option>Fashion Design</option>
+                        <option>Quality Control</option>
+                        <option>Supply Chain</option>
+                        <option>IT & Technology</option>
+                        <option>Merchandising</option>
+                    </select>
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.35-4.35"/>
+                        </svg>
+                        Search Talent
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- For Employers Section -->
+<section class="employers-section">
+    <div class="container">
+        <div class="employers-content">
+            <div class="employers-text">
+                <h2>For Employers</h2>
+                <p class="lead">Find the perfect candidate for your apparel business from our verified talent pool</p>
+                <div class="employer-features">
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Access to 5,000+ verified professionals</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Advanced filtering by skills and experience</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Direct contact with candidates</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Portfolio and work samples review</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary-custom">Post Job Opening</button>
+            </div>
+            <div class="employers-image">
+                <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="For Employers" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Talent Filters -->
+<section class="talent-filters-section">
+    <div class="container">
+        <div class="filters-bar">
+            <div class="filter-group">
+                <label>Experience Level:</label>
+                <select class="filter-select">
+                    <option>All Levels</option>
+                    <option>0-2 years</option>
+                    <option>3-5 years</option>
+                    <option>6-10 years</option>
+                    <option>10+ years</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Location:</label>
+                <select class="filter-select">
+                    <option>All Locations</option>
+                    <option>Colombo</option>
+                    <option>Gampaha</option>
+                    <option>Kandy</option>
+                    <option>Matara</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Expected Salary:</label>
+                <select class="filter-select">
+                    <option>Any Range</option>
+                    <option>Under LKR 50,000</option>
+                    <option>LKR 50,000 - 100,000</option>
+                    <option>LKR 100,000 - 200,000</option>
+                    <option>Above LKR 200,000</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Availability:</label>
+                <select class="filter-select">
+                    <option>All</option>
+                    <option>Immediately Available</option>
+                    <option>Available in 1 month</option>
+                    <option>Available in 3 months</option>
+                    <option>Not actively looking</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Talent Profiles -->
+<section class="talent-profiles-section">
+    <div class="container">
+        <div class="profiles-header">
+            <h2>Featured Talent Profiles</h2>
+            <div class="results-count">1,245 professionals found</div>
+        </div>
+        
+        <div class="talent-profiles">
+            <!-- Profile Card 1 -->
+            <div class="talent-profile-card">
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        <img src="https://images.pexels.com/photos/1499327/pexels-photo-1499327.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" alt="Priya Sharma" />
+                    </div>
+                    <div class="profile-basic-info">
+                        <h3>Priya Sharma</h3>
+                        <p class="current-position">Senior Production Manager</p>
+                        <div class="profile-meta">
+                            <span class="location">📍 Colombo, Sri Lanka</span>
+                            <span class="experience">👔 8 years experience</span>
+                            <span class="availability">🟢 Available</span>
+                        </div>
+                    </div>
+                    <div class="profile-rating">
+                        <div class="rating-stars">⭐ 4.9</div>
+                        <div class="rating-count">(24 reviews)</div>
+                    </div>
+                </div>
+                <div class="profile-summary">
+                    <p>Experienced production manager with expertise in lean manufacturing, team leadership, and quality optimization. Successfully managed teams of 50+ employees.</p>
+                </div>
+                <div class="profile-skills">
+                    <span class="skill-tag">Production Management</span>
+                    <span class="skill-tag">Lean Manufacturing</span>
+                    <span class="skill-tag">Team Leadership</span>
+                    <span class="skill-tag">Quality Control</span>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn btn-primary-custom">Contact</button>
+                    <button class="btn btn-outline-custom">View Profile</button>
+                    <button class="btn btn-text">Save</button>
+                </div>
+            </div>
+
+            <!-- Profile Card 2 -->
+            <div class="talent-profile-card">
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        <img src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" alt="Rajesh Kumar" />
+                    </div>
+                    <div class="profile-basic-info">
+                        <h3>Rajesh Kumar</h3>
+                        <p class="current-position">Fashion Designer</p>
+                        <div class="profile-meta">
+                            <span class="location">📍 Gampaha, Sri Lanka</span>
+                            <span class="experience">👔 5 years experience</span>
+                            <span class="availability">🟡 Available in 1 month</span>
+                        </div>
+                    </div>
+                    <div class="profile-rating">
+                        <div class="rating-stars">⭐ 4.7</div>
+                        <div class="rating-count">(18 reviews)</div>
+                    </div>
+                </div>
+                <div class="profile-summary">
+                    <p>Creative fashion designer specializing in contemporary women's wear. Strong portfolio with international brands and trend forecasting expertise.</p>
+                </div>
+                <div class="profile-skills">
+                    <span class="skill-tag">Fashion Design</span>
+                    <span class="skill-tag">Adobe Creative Suite</span>
+                    <span class="skill-tag">Trend Forecasting</span>
+                    <span class="skill-tag">Women's Wear</span>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn btn-primary-custom">Contact</button>
+                    <button class="btn btn-outline-custom">View Profile</button>
+                    <button class="btn btn-text">Save</button>
+                </div>
+            </div>
+
+            <!-- Profile Card 3 -->
+            <div class="talent-profile-card">
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" alt="Sarah Johnson" />
+                    </div>
+                    <div class="profile-basic-info">
+                        <h3>Sarah Johnson</h3>
+                        <p class="current-position">Quality Assurance Manager</p>
+                        <div class="profile-meta">
+                            <span class="location">📍 Kandy, Sri Lanka</span>
+                            <span class="experience">👔 6 years experience</span>
+                            <span class="availability">🟢 Available</span>
+                        </div>
+                    </div>
+                    <div class="profile-rating">
+                        <div class="rating-stars">⭐ 4.8</div>
+                        <div class="rating-count">(31 reviews)</div>
+                    </div>
+                </div>
+                <div class="profile-summary">
+                    <p>QA specialist with extensive knowledge of international quality standards, AQL inspection, and process improvement methodologies.</p>
+                </div>
+                <div class="profile-skills">
+                    <span class="skill-tag">Quality Assurance</span>
+                    <span class="skill-tag">AQL Standards</span>
+                    <span class="skill-tag">Process Improvement</span>
+                    <span class="skill-tag">ISO Standards</span>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn btn-primary-custom">Contact</button>
+                    <button class="btn btn-outline-custom">View Profile</button>
+                    <button class="btn btn-text">Save</button>
+                </div>
+            </div>
+
+            <!-- Profile Card 4 -->
+            <div class="talent-profile-card">
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" alt="Michael Chen" />
+                    </div>
+                    <div class="profile-basic-info">
+                        <h3>Michael Chen</h3>
+                        <p class="current-position">Supply Chain Specialist</p>
+                        <div class="profile-meta">
+                            <span class="location">📍 Ratmalana, Sri Lanka</span>
+                            <span class="experience">👔 7 years experience</span>
+                            <span class="availability">🟢 Available</span>
+                        </div>
+                    </div>
+                    <div class="profile-rating">
+                        <div class="rating-stars">⭐ 4.6</div>
+                        <div class="rating-count">(15 reviews)</div>
+                    </div>
+                </div>
+                <div class="profile-summary">
+                    <p>Supply chain expert with proven track record in logistics optimization, vendor management, and cost reduction strategies for apparel industry.</p>
+                </div>
+                <div class="profile-skills">
+                    <span class="skill-tag">Supply Chain</span>
+                    <span class="skill-tag">Logistics</span>
+                    <span class="skill-tag">Vendor Management</span>
+                    <span class="skill-tag">Cost Optimization</span>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn btn-primary-custom">Contact</button>
+                    <button class="btn btn-outline-custom">View Profile</button>
+                    <button class="btn btn-text">Save</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Load More -->
+        <div class="load-more-section">
+            <button class="btn btn-outline-custom">Load More Profiles</button>
+        </div>
+    </div>
+</section>
+
+<!-- For Job Seekers -->
+<section class="job-seekers-section">
+    <div class="container">
+        <div class="job-seekers-content">
+            <div class="seekers-image">
+                <img src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="For Job Seekers" />
+            </div>
+            <div class="seekers-text">
+                <h2>For Job Seekers</h2>
+                <p class="lead">Showcase your skills and get discovered by top employers in the apparel industry</p>
+                <div class="seeker-features">
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Create comprehensive professional profile</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Upload portfolio and work samples</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Get contacted directly by employers</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Access to exclusive job opportunities</span>
+                    </div>
+                </div>
+                <div class="seeker-buttons">
+                    <button class="btn btn-primary-custom">Create Profile</button>
+                    <button class="btn btn-outline-custom">Upload CV</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Success Stories -->
+<section class="success-stories-section">
+    <div class="container">
+        <h2 class="section-title">Success Stories</h2>
+        <div class="stories-grid">
+            <div class="story-card">
+                <div class="story-content">
+                    <p>"I found my dream job as a Production Manager through Apparel Dotz. The platform connected me directly with hiring managers."</p>
+                    <div class="story-author">
+                        <div class="author-image">
+                            <img src="https://images.pexels.com/photos/1499327/pexels-photo-1499327.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Priya" />
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya S.</h4>
+                            <span>Production Manager at MAS Holdings</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-content">
+                    <p>"As an employer, I've hired 5 talented professionals through this platform. The quality of candidates is exceptional."</p>
+                    <div class="story-author">
+                        <div class="author-image">
+                            <img src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="David" />
+                        </div>
+                        <div class="author-info">
+                            <h4>David L.</h4>
+                            <span>HR Director at Brandix</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-content">
+                    <p>"The platform helped me transition from design to management role. Great networking opportunities and career guidance."</p>
+                    <div class="story-author">
+                        <div class="author-image">
+                            <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Anjali" />
+                        </div>
+                        <div class="author-info">
+                            <h4>Anjali R.</h4>
+                            <span>Design Manager at Ocean Lanka</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

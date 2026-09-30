@@ -1,0 +1,745 @@
+@layer components {
+  .container, .section {
+    @apply mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  /* Header */
+  .site-header {
+    @apply sticky top-0 z-30 flex flex-wrap items-center justify-between gap-3 border-b border-hairline bg-white px-4 py-3 sm:px-6 lg:flex-nowrap lg:gap-8 lg:px-10 lg:py-4;
+  }
+
+  .header-bar {
+    @apply flex w-full min-w-0 items-center justify-between gap-3 lg:w-auto lg:flex-1;
+  }
+
+  .logo {
+    @apply font-body text-sm font-semibold uppercase tracking-[0.08em] text-ink no-underline sm:text-[0.9rem];
+  }
+
+  .logo span { @apply text-ink; }
+
+  .site-nav {
+    @apply hidden w-full flex-col items-stretch gap-0 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-6;
+  }
+
+  .site-nav.open {
+    @apply flex border-b border-hairline bg-white p-4 lg:border-0 lg:bg-transparent lg:p-0;
+    transition: opacity var(--duration-medium) var(--ease-ui);
+  }
+
+  .site-nav a {
+    @apply border-b-2 border-transparent px-1 py-2 text-sm text-graphite no-underline transition-colors duration-150 hover:text-ink;
+  }
+
+  .site-nav a.active {
+    @apply border-ink font-medium text-ink;
+  }
+
+  .site-header .mobile-menu {
+    @apply inline-flex cursor-pointer items-center justify-center border-0 bg-transparent p-2 text-ink lg:hidden;
+  }
+
+  .icon-button {
+    @apply inline-flex cursor-pointer items-center border-0 bg-transparent text-ink;
+  }
+
+  .nav-utilities {
+    @apply flex flex-wrap items-center gap-4 border-t border-hairline pt-3 lg:border-0 lg:pt-0;
+  }
+
+  .bag-link, .saved-link {
+    @apply inline-flex items-center gap-1.5 text-sm text-graphite no-underline transition-colors duration-150 hover:text-ink;
+  }
+
+  .bag-link span, .saved-link span {
+    @apply font-label text-[10px] font-medium uppercase tracking-wider text-ash;
+  }
+
+  /* Footer */
+  .site-footer {
+    @apply grid w-full gap-8 bg-ink px-4 py-14 text-inverse/75 sm:px-6 lg:grid-cols-[1.5fr_repeat(3,1fr)] lg:px-10;
+  }
+
+  .site-footer .logo, .site-footer h4 { @apply text-inverse; }
+
+  .site-footer h4 {
+    @apply mb-2 font-label text-xs font-medium uppercase tracking-[0.14em];
+  }
+
+  .site-footer a {
+    @apply block py-1 text-sm text-inverse/70 no-underline transition-colors duration-150 hover:text-inverse;
+  }
+
+  .site-footer p { @apply max-w-sm text-sm leading-relaxed text-inverse/70; }
+
+  .site-footer small {
+    @apply col-span-full border-t border-inverse/10 pt-6 font-label text-[10px] uppercase tracking-wider text-inverse/45;
+  }
+
+  /* Heroes */
+  .home-hero, .page-hero {
+    @apply relative flex flex-col justify-end bg-ink bg-cover bg-center px-0 pb-14 pt-24 text-inverse sm:pb-16 sm:pt-28;
+    min-height: clamp(400px, 62vh, 680px);
+  }
+
+  .page-hero {
+    min-height: clamp(300px, 44vh, 480px);
+  }
+
+  .hero-content { @apply max-w-3xl; }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex min-h-[42px] cursor-pointer items-center justify-center gap-2 rounded-sm border border-transparent px-6 py-2.5 text-sm font-medium no-underline transition-colors duration-150;
+  }
+
+  .btn-primary {
+    @apply bg-ink text-inverse hover:bg-graphite;
+  }
+
+  .btn-outline {
+    @apply border-hairline bg-transparent text-ink hover:border-ink;
+  }
+
+  .btn-text {
+    @apply bg-transparent px-1 text-ink underline-offset-4 hover:underline;
+  }
+
+  .btn-light {
+    @apply bg-inverse text-ink hover:bg-mist;
+  }
+
+  .btn:disabled {
+    @apply cursor-not-allowed opacity-50;
+  }
+
+  .text-link {
+    @apply font-medium text-ink underline-offset-4 transition-colors duration-150 hover:underline;
+  }
+
+  .center { @apply mt-8 flex justify-center; }
+
+  /* Search & filters */
+  .home-search, .filters, .job-search, .newsletter-band form {
+    @apply mt-6 grid gap-3 rounded-sm border border-hairline bg-white p-3;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 640px) {
+    .home-search, .job-search, .newsletter-band form {
+      grid-template-columns: minmax(140px, 170px) 1fr auto;
+    }
+    .filters { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (min-width: 1024px) {
+    .filters { grid-template-columns: 1.4fr repeat(4, 1fr); }
+  }
+
+  input, select, textarea {
+    @apply w-full min-h-[44px] rounded-sm border border-hairline bg-white px-3 py-2.5 text-ink transition-colors duration-150 focus:border-ink;
+  }
+
+  textarea { @apply resize-y; }
+
+  .quick-filters { @apply mt-4 flex flex-wrap gap-2; }
+
+  .quick-filters button {
+    @apply cursor-pointer rounded-sm border border-inverse/30 bg-inverse/10 px-3 py-2 font-label text-[11px] uppercase tracking-wider text-inverse transition-colors duration-150 hover:bg-inverse/20;
+  }
+
+  .quick-filters button.active {
+    @apply border-inverse bg-inverse text-ink;
+  }
+
+  .filter-bar-section {
+    @apply border-b border-hairline bg-white py-5;
+  }
+
+  .filters { @apply mt-0; }
+
+  .filters.compact {
+    @apply mb-5 flex flex-wrap items-center gap-3 border-0 bg-transparent p-0;
+  }
+
+  .search-hero {
+    @apply relative z-10 -mt-8 px-4 sm:px-6 lg:px-8;
+  }
+
+  .search-hero .job-search { @apply mx-auto mt-0 max-w-[1180px]; }
+
+  /* Sections */
+  .section-title { @apply mb-8 max-w-2xl; }
+
+  .section-title p {
+    @apply text-base leading-relaxed text-ash;
+  }
+
+  .section-heading-row {
+    @apply mb-6 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end;
+  }
+
+  .muted-band {
+    @apply w-full max-w-none bg-mist py-16 sm:py-20 lg:py-24;
+    padding-left: max(1rem, calc((100vw - 1180px) / 2));
+    padding-right: max(1rem, calc((100vw - 1180px) / 2));
+  }
+
+  .dark-section {
+    @apply bg-ink py-16 text-inverse sm:py-20 lg:py-24;
+  }
+
+  .dark-section .section-title h2,
+  .dark-section .stat strong {
+    @apply text-inverse;
+  }
+
+  .stat {
+    @apply grid gap-2 border-t border-inverse/15 pt-6;
+  }
+
+  .stat strong {
+    @apply block font-display text-4xl font-normal leading-none text-inverse sm:text-5xl;
+  }
+
+  .stat span {
+    @apply font-label text-[11px] uppercase tracking-[0.14em] text-inverse/60;
+  }
+
+  .mini-features { @apply my-4 flex flex-wrap gap-2; }
+
+  /* Grids */
+  .solution-grid, .feature-grid, .values-grid, .stats-grid, .products-grid,
+  .collection-grid, .service-grid, .testimonial-grid, .team-grid, .faq-grid,
+  .admin-metrics, .process-grid, .supplier-grid, .job-grid {
+    @apply grid gap-5 sm:gap-6;
+  }
+
+  .solution-grid, .feature-grid, .values-grid, .stats-grid, .process-grid, .admin-metrics {
+    @apply grid-cols-1 sm:grid-cols-2 xl:grid-cols-3;
+  }
+
+  .products-grid, .collection-grid, .service-grid, .supplier-grid {
+    @apply grid-cols-1 sm:grid-cols-2 lg:grid-cols-3;
+  }
+
+  .testimonial-grid, .team-grid, .job-grid, .faq-grid {
+    @apply grid-cols-1 md:grid-cols-2;
+  }
+
+  .admin-dashboard-grid {
+    @apply grid grid-cols-1 gap-5 lg:grid-cols-2;
+  }
+
+  /* Cards */
+  .solution-card, .supplier-card, .product-card, .collection-card, .service-card,
+  .job-card, .talent-card, .testimonial, .team-card, .faq-grid article,
+  .values-grid article, .feature-grid article, .process-grid article,
+  .metric, .admin-panel, .auth-card, .contact-panel {
+    @apply rounded-md border border-hairline bg-white p-5 sm:p-6;
+  }
+
+  .solution-card, .supplier-card, .product-card, .service-card, .testimonial,
+  .team-card, .faq-grid article, .values-grid article, .feature-grid article,
+  .process-grid article, .metric, .admin-panel {
+    @apply min-w-0;
+  }
+
+  .solution-card, .service-card, .testimonial, .team-card, .faq-grid article,
+  .values-grid article, .feature-grid article, .process-grid article {
+    @apply flex flex-col;
+  }
+
+  .solution-card p, .service-card p, .testimonial p, .team-card span,
+  .faq-grid p, .values-grid p, .feature-grid p, .process-grid p {
+    @apply text-ash;
+  }
+
+  .solution-card a {
+    @apply mt-auto text-sm font-medium text-ink underline-offset-4 transition-colors duration-150 hover:underline;
+  }
+
+  .solution-card svg, .feature-grid svg { @apply text-ink; }
+
+  .solution-card a, .collection-card { @apply no-underline; }
+
+  .supplier-card, .job-card, .talent-card { @apply grid gap-4; }
+
+  .supplier-card img, .supplier-card .image-fallback {
+    @apply aspect-[5/4] w-full rounded-sm object-cover;
+  }
+
+  .supplier-card-header {
+    @apply mb-1 flex items-start justify-between gap-3;
+  }
+
+  .trust-score {
+    @apply shrink-0 rounded-sm border border-hairline px-2 py-1 font-label text-[10px] font-medium uppercase tracking-wider text-ink;
+  }
+
+  .muted { @apply flex flex-wrap items-center gap-1.5 text-ash; }
+
+  .tags { @apply flex flex-wrap gap-2; }
+
+  .tags span, .mini-features span, .status-pill {
+    @apply rounded-sm border border-hairline px-2 py-1 font-label text-[10px] uppercase tracking-wider text-ash;
+  }
+
+  .status-pill.active, .status-pill.read, .status-pill.reviewed {
+    @apply border-ink text-ink;
+  }
+
+  .status-pill.archived, .status-pill.unread, .status-pill.new {
+    @apply border-error/40 text-error;
+  }
+
+  /* Product card */
+  .product-card { @apply overflow-hidden p-0; }
+
+  .product-image {
+    @apply block aspect-[4/5] overflow-hidden bg-mist;
+  }
+
+  .product-image img, .product-image .image-fallback {
+    @apply h-full w-full object-cover transition-transform duration-[400ms] ease-out;
+  }
+
+  .product-card:hover img { @apply scale-[1.02]; }
+
+  .product-info { @apply p-5; }
+
+  .product-info p { @apply text-sm text-ash; }
+
+  .product-info .card-actions { @apply mt-4; }
+
+  .product-info h3 a {
+    @apply font-body text-lg font-medium text-ink no-underline transition-colors duration-150 hover:text-graphite;
+  }
+
+  .card-kicker, .price-row, .rating, .card-actions, .talent-heading,
+  .job-meta, .table-actions {
+    @apply flex flex-wrap items-center gap-2;
+  }
+
+  .card-kicker { @apply justify-between; }
+
+  .card-kicker > span:first-child {
+    @apply font-label text-[10px] uppercase tracking-[0.14em] text-ash;
+  }
+
+  .price-row strong, .modal-price {
+    @apply font-body text-xl font-semibold text-ink;
+  }
+
+  .save-button {
+    @apply inline-flex cursor-pointer items-center border-0 bg-transparent text-ink transition-opacity duration-150 hover:opacity-60;
+  }
+
+  .stars { @apply inline-flex gap-0.5 text-ink; }
+
+  .rating span { @apply text-sm text-ash; }
+
+  /* Split layouts */
+  .featured-collection, .split-section, .style-guide, .contact-layout,
+  .product-detail, .booking-panel, .supplier-hero, .quick-view {
+    @apply grid items-center gap-8 lg:grid-cols-2 lg:gap-12;
+  }
+
+  .featured-collection img, .featured-collection .image-fallback,
+  .style-guide img, .split-section img, .product-detail img,
+  .product-detail .image-fallback, .supplier-hero img, .supplier-hero .image-fallback {
+    @apply aspect-[4/3] w-full rounded-sm object-cover;
+  }
+
+  .collection-card {
+    @apply relative min-h-[320px] overflow-hidden p-0 text-inverse sm:min-h-[360px];
+  }
+
+  .collection-card img, .collection-card .image-fallback {
+    @apply absolute inset-0 h-full w-full object-cover transition-transform duration-[400ms] ease-out;
+  }
+
+  .collection-card:hover img { @apply scale-[1.02]; }
+
+  .collection-card div {
+    @apply absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent px-5 pb-5 pt-16;
+  }
+
+  /* Bands */
+  .newsletter-band, .cta-band {
+    @apply bg-ink px-4 py-14 text-center text-inverse sm:px-6 sm:py-16;
+    padding-left: max(1rem, calc((100vw - 1180px) / 2));
+    padding-right: max(1rem, calc((100vw - 1180px) / 2));
+  }
+
+  .section.cta-band { @apply w-full max-w-none; }
+
+  .cta-band .btn-primary, .newsletter-band .btn-primary {
+    @apply bg-inverse text-ink hover:bg-mist;
+  }
+
+  .newsletter-band form { @apply mx-auto mt-5 max-w-xl; }
+
+  /* Jobs & talent */
+  .category-row {
+    @apply mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3;
+  }
+
+  .category-row button, .pagination > button {
+    @apply cursor-pointer rounded-sm border border-hairline bg-white px-4 py-3 text-left text-ink transition-colors duration-150 hover:border-ink;
+  }
+
+  .category-row button.active {
+    @apply border-ink;
+  }
+
+  .job-card { grid-template-columns: 1fr; }
+
+  @media (min-width: 640px) {
+    .job-card { grid-template-columns: 90px minmax(0, 1fr) auto; }
+  }
+
+  .job-card img, .job-card .image-fallback {
+    @apply aspect-square w-full rounded-sm object-cover sm:w-[90px];
+  }
+
+  .job-actions, .talent-actions {
+    @apply flex flex-col items-stretch gap-2 sm:items-end;
+  }
+
+  .job-list, .talent-list { @apply grid gap-4; }
+
+  .talent-card { grid-template-columns: 1fr; }
+
+  @media (min-width: 640px) {
+    .talent-card { grid-template-columns: 120px 1fr; }
+  }
+
+  .talent-card img, .talent-card .image-fallback,
+  .team-card img, .team-card .image-fallback,
+  .testimonial img, .testimonial .image-fallback {
+    @apply aspect-square w-full rounded-sm object-cover;
+  }
+
+  .testimonial img, .testimonial .image-fallback {
+    @apply max-w-[68px];
+  }
+
+  /* Services */
+  .check-list { @apply list-none p-0; }
+
+  .check-list li, .service-card li {
+    @apply my-2 flex items-center gap-2 text-sm text-ash;
+  }
+
+  .service-card img, .service-card .image-fallback {
+    @apply aspect-[5/4] w-full rounded-sm object-cover;
+  }
+
+  .service-card-footer {
+    @apply mt-auto flex flex-col items-stretch gap-3 border-t border-hairline pt-4 sm:flex-row sm:items-center sm:justify-between;
+  }
+
+  .service-card-footer strong {
+    @apply font-body text-base font-semibold text-ink;
+  }
+
+  /* Contact */
+  .contact-panel p { @apply flex items-center gap-2 text-sm; }
+
+  .social-links, .quick-links { @apply flex flex-wrap gap-2; }
+
+  .social-links a, .quick-links a {
+    @apply rounded-sm border border-hairline px-3 py-2 text-sm no-underline transition-colors duration-150 hover:border-ink;
+  }
+
+  .map-placeholder {
+    @apply grid min-h-[280px] place-items-center bg-mist px-4 text-center sm:min-h-[320px];
+  }
+
+  .map-placeholder > div {
+    @apply rounded-md border border-hairline bg-white p-6 sm:p-7;
+  }
+
+  /* Forms */
+  .form-grid { @apply grid gap-4; }
+
+  .form-row { @apply grid grid-cols-1 gap-4 sm:grid-cols-2; }
+
+  .field { @apply grid gap-1.5 text-left; }
+
+  .field span {
+    @apply font-label text-[11px] font-medium uppercase tracking-[0.14em] text-ash;
+  }
+
+  .field-error, .error { @apply text-sm text-error; }
+
+  .checkbox-row { @apply flex items-center gap-2; }
+
+  .checkbox-row input { @apply min-h-0 w-auto; }
+
+  .success-message {
+    @apply rounded-sm border border-hairline bg-mist p-3 text-sm text-ink;
+  }
+
+  /* Auth */
+  .auth-page {
+    @apply grid min-h-[calc(100svh-64px)] place-items-center bg-ink bg-cover bg-center px-4 py-12;
+    background-image: linear-gradient(to top, rgba(0,0,0,.65) 0%, rgba(0,0,0,.25) 60%, transparent 100%), url("https://images.pexels.com/photos/1884584/pexels-photo-1884584.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop");
+  }
+
+  .auth-card { @apply w-full max-w-md; }
+
+  .demo-page strong {
+    @apply my-5 block font-display text-6xl font-normal text-ink sm:text-7xl;
+  }
+
+  /* Admin */
+  .admin-layout {
+    @apply grid min-h-screen bg-gallery lg:grid-cols-[260px_1fr];
+  }
+
+  .admin-layout aside {
+    @apply flex flex-col gap-1 bg-ink p-5 text-inverse lg:sticky lg:top-0 lg:h-screen;
+  }
+
+  .admin-layout aside a, .admin-layout aside button {
+    @apply text-inverse no-underline;
+  }
+
+  .admin-layout aside .logo {
+    @apply text-inverse;
+  }
+
+  .admin-layout aside .eyebrow {
+    @apply text-inverse/50;
+  }
+
+  .admin-layout aside a:not(.logo) {
+    @apply rounded-sm px-3 py-2.5 text-sm transition-colors duration-150 hover:bg-inverse/10;
+  }
+
+  .admin-layout aside a.active:not(.logo) {
+    @apply bg-inverse/10 font-medium;
+  }
+
+  .admin-main { @apply overflow-x-auto p-5 sm:p-7 lg:p-8; }
+
+  .admin-main h2, .admin-panel h2 {
+    @apply font-body text-xl font-semibold sm:text-2xl;
+  }
+
+  .admin-header {
+    @apply mb-6 flex flex-col items-start justify-between gap-4 sm:flex-row;
+  }
+
+  .admin-toolbar { @apply mb-4 max-w-md; }
+
+  table {
+    @apply w-full overflow-hidden rounded-md border border-hairline bg-white;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    @apply border-b border-hairline px-4 py-3.5 text-left align-top text-sm;
+  }
+
+  th {
+    @apply bg-mist font-label text-[10px] font-medium uppercase tracking-[0.14em] text-ash;
+  }
+
+  td small, .admin-panel span { @apply mt-1 block text-ash; }
+
+  .table-title { @apply flex items-center gap-3; }
+
+  .table-title img, .table-title .image-fallback {
+    @apply h-11 w-11 rounded-sm object-cover;
+  }
+
+  .admin-main table { @apply min-w-[640px] sm:min-w-[760px]; }
+
+  .demo-page table { @apply min-w-[520px] sm:min-w-[620px]; }
+
+  .metric strong {
+    @apply font-display text-4xl font-normal text-ink;
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    @apply fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-4;
+    transition: opacity var(--duration-medium) var(--ease-ui);
+  }
+
+  .modal {
+    @apply relative max-h-[88vh] w-full max-w-3xl overflow-auto rounded-md border border-hairline bg-white p-6 sm:p-8;
+  }
+
+  .modal h2 {
+    @apply pr-10 font-body text-2xl font-semibold sm:text-3xl;
+  }
+
+  .modal-close {
+    @apply absolute right-4 top-4 inline-flex cursor-pointer items-center border-0 bg-transparent p-2 text-ink transition-opacity duration-150 hover:opacity-60;
+  }
+
+  .quick-view img, .quick-view .image-fallback, .profile-modal-image {
+    @apply aspect-[4/3] w-full rounded-sm object-cover;
+  }
+
+  .detail-list {
+    @apply grid gap-2;
+    grid-template-columns: max-content 1fr;
+  }
+
+  .detail-list dl { @apply contents; }
+
+  .detail-list dt { @apply font-medium text-ash; }
+
+  .detail-list .detail-block { @apply col-span-full mb-3; }
+
+  .pagination {
+    @apply mt-8 flex flex-wrap items-center justify-center gap-2;
+  }
+
+  .pagination > button.active {
+    @apply bg-ink text-inverse;
+  }
+
+  .empty-state {
+    @apply grid place-items-center rounded-md border border-dashed border-hairline bg-white p-8 text-center text-ash;
+  }
+
+  .image-fallback {
+    @apply flex items-center justify-center bg-mist font-label text-sm uppercase tracking-wider text-ash;
+  }
+
+  /* Toasts */
+  .toast-stack {
+    @apply fixed right-4 top-20 z-[70] grid gap-2 sm:right-5;
+  }
+
+  .toast {
+    @apply rounded-sm border border-hairline border-l-2 border-l-ink bg-white p-3.5 text-sm;
+    width: min(330px, calc(100vw - 2rem));
+  }
+
+  .toast.error { @apply border-l-error; }
+
+  .toast.info { @apply border-l-graphite; }
+
+  /* Bag & saved */
+  .bag-page, .saved-page, .search-page, .account-page, .supplier-page {
+    @apply pb-16 sm:pb-20;
+  }
+
+  .bag-list, .saved-list { @apply grid gap-4; }
+
+  .bag-item, .saved-item {
+    @apply grid items-center gap-4 rounded-md border border-hairline bg-white p-4;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 640px) {
+    .bag-item, .saved-item { grid-template-columns: 90px 1fr auto; }
+  }
+
+  .bag-item img, .bag-item .image-fallback,
+  .saved-item img, .saved-item .image-fallback {
+    @apply aspect-square h-[90px] w-[90px] rounded-sm object-cover;
+  }
+
+  .bag-item-actions, .qty-controls {
+    @apply flex flex-wrap items-center gap-2;
+  }
+
+  .qty-controls button {
+    @apply flex min-h-9 min-w-9 cursor-pointer items-center justify-center rounded-sm border border-hairline bg-mist transition-colors duration-150 hover:border-ink;
+  }
+
+  .bag-summary {
+    @apply mt-6 grid max-w-md gap-4 rounded-md border border-hairline bg-white p-5;
+  }
+
+  .bag-summary-row { @apply flex items-center justify-between; }
+
+  .saved-tabs { @apply mb-6 flex flex-wrap gap-2; }
+
+  .saved-tabs button {
+    @apply cursor-pointer rounded-sm border border-hairline bg-white px-4 py-2 text-sm transition-colors duration-150 hover:border-ink;
+  }
+
+  .saved-tabs button.active {
+    @apply border-ink bg-ink text-inverse;
+  }
+
+  .search-section { @apply mb-10; }
+
+  .search-section h3 {
+    @apply mb-4 font-body text-xl font-semibold;
+  }
+
+  .product-options { @apply my-5 grid gap-4; }
+
+  .option-row { @apply grid gap-2; }
+
+  .option-pills { @apply flex flex-wrap gap-2; }
+
+  .option-pills button {
+    @apply cursor-pointer rounded-sm border border-hairline bg-white px-3 py-2 text-sm transition-colors duration-150 hover:border-ink;
+  }
+
+  .option-pills button.active { @apply border-ink; }
+
+  .account-card {
+    @apply max-w-lg rounded-md border border-hairline bg-white p-6 sm:p-7;
+  }
+
+  .account-links { @apply mt-5 grid gap-2; }
+
+  .account-links a { @apply no-underline; }
+
+  /* Mobile */
+  @media (max-width: 639px) {
+    .card-actions, .talent-actions, .job-actions {
+      @apply w-full flex-col items-stretch;
+    }
+
+    .card-actions .btn, .bag-item-actions .btn { @apply w-full; }
+
+    .detail-list { grid-template-columns: 1fr; }
+
+    .detail-list dd { @apply mb-2 ml-0; }
+
+    .toast-stack { @apply inset-x-4 right-auto; }
+
+    .toast { @apply w-full; }
+  }
+
+  @media (max-width: 1023px) {
+    .admin-layout aside {
+      @apply grid h-auto grid-cols-2 gap-2;
+    }
+
+    .admin-layout aside .logo,
+    .admin-layout aside .eyebrow {
+      @apply col-span-full;
+    }
+  }
+
+  @media (max-width: 639px) {
+    .admin-layout aside { @apply grid-cols-1; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

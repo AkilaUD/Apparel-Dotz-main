@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "./design/tokens.css";
+@import "./design/typography.css";
+@import "./design/components.css";
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

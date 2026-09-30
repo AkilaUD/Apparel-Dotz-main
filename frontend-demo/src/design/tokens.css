@@ -1,0 +1,23 @@
+@theme {
+  --font-display: "Bodoni Moda", Georgia, "Times New Roman", serif;
+  --font-body: "Libre Franklin", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Archivo Narrow", ui-sans-serif, system-ui, sans-serif;
+
+  --color-white: #ffffff;
+  --color-gallery: #fafaf8;
+  --color-mist: #f4f3f1;
+  --color-ink: #0d0d0d;
+  --color-graphite: #3d3d3d;
+  --color-ash: #8a8580;
+  --color-hairline: #e8e6e3;
+  --color-accent: #6b5344;
+  --color-inverse: #ffffff;
+  --color-error: #9b3b3f;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  --ease-ui: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --duration-fast: 150ms;
+  --duration-medium: 200ms;
+}

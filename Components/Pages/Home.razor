@@ -1,0 +1,703 @@
+﻿@page "/"
+
+<PageTitle>Apparel Dotz - A-Z Apparel Solutions Platform</PageTitle>
+
+<!-- Hero Section with Search -->
+<section class="hero-section">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1 class="hero-title">We Connect ApparelDotz</h1>
+            <p class="hero-subtitle"><b>Any Solutions </b> EPR/HR/Payroll/WareHouse/Garment Orders/ Manufacturing facilities/ Let over materials/ JOB Hub/ CV Hub </p>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <select class="search-category">
+                        <option>All Categories</option>
+                        <option>Suppliers</option>
+                        <option>Manufacturers</option>
+                        <option>Fabrics</option>
+                        <option>Trims</option>
+                        <option>Packaging</option>
+                        <option>Jobs</option>
+                        <option>Services</option>
+                    </select>
+                    <input type="text" placeholder="Search suppliers, products, jobs, or services..." class="search-input" />
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.35-4.35"/>
+                        </svg>
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quick Filter Buttons -->
+            <div class="quick-filters">
+                <button class="filter-btn active">All Solutions</button>
+                <button class="filter-btn">Suppliers</button>
+                <button class="filter-btn">Jobs</button>
+                <button class="filter-btn">Manufacturing</button>
+                <button class="filter-btn">IT Solutions</button>
+            </div>
+        </div>
+        
+        <!-- Dynamic Ads Ribbon -->
+        <div class="ads-ribbon">
+            <div class="ads-container">
+                <div class="ad-slide active">
+                    <img src="https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop" alt="Premium Fabric Suppliers" />
+                    <div class="ad-content">
+                        <h3>Premium Fabric Suppliers</h3>
+                        <p>Connect with verified fabric suppliers worldwide</p>
+                    </div>
+                </div>
+                <div class="ad-slide">
+                    <img src="https://images.pexels.com/photos/3965545/pexels-photo-3965545.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop" alt="Manufacturing Solutions" />
+                    <div class="ad-content">
+                        <h3>Manufacturing Solutions</h3>
+                        <p>Complete garment manufacturing services</p>
+                    </div>
+                </div>
+                <div class="ad-slide">
+                    <img src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop" alt="Apparel Jobs" />
+                    <div class="ad-content">
+                        <h3>Latest Apparel Jobs</h3>
+                        <p>Find your next career opportunity</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Solution Categories -->
+<section class="solutions-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Complete Apparel Solutions</h2>
+            <p class="section-subtitle">Everything you need for your apparel business, all in one platform</p>
+        </div>
+        <div class="solutions-grid">
+            <div class="solution-card premium">
+                <div class="solution-badge">Popular</div>
+                <div class="solution-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <h3>Supplier Network</h3>
+                <p>Connect with verified suppliers for fabrics, trims, packaging, and more across the globe</p>
+                <div class="solution-stats">
+                    <div class="stat">
+                        <span class="stat-number">2,500+</span>
+                        <span class="stat-label">Suppliers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
+                </div>
+                <button class="solution-btn">Explore Suppliers</button>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                    </svg>
+                </div>
+                <h3>Manufacturing</h3>
+                <p>Complete garment manufacturing and sub-contracting solutions with quality assurance</p>
+                <div class="solution-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Manufacturers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1M+</span>
+                        <span class="stat-label">Units/Month</span>
+                    </div>
+                </div>
+                <button class="solution-btn">Find Manufacturers</button>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
+                </div>
+                <h3>IT Solutions</h3>
+                <p>ERP systems, warehouse management, and digital transformation solutions</p>
+                <div class="solution-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">IT Services</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                </div>
+                <button class="solution-btn">View IT Solutions</button>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                </div>
+                <h3>Logistics & Transport</h3>
+                <p>Comprehensive warehouse management and transportation solutions worldwide</p>
+                <div class="solution-stats">
+                    <div class="stat">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Partners</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Global</span>
+                        <span class="stat-label">Coverage</span>
+                    </div>
+                </div>
+                <button class="solution-btn">Explore Logistics</button>
+            </div>
+
+            <div class="solution-card featured">
+                <div class="solution-badge">Hot</div>
+                <div class="solution-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                    </svg>
+                </div>
+                <h3>Talent Hub & Jobs</h3>
+                <p>Find skilled professionals and post job opportunities in the apparel industry</p>
+                <div class="solution-stats">
+                    <div class="stat">
+                        <span class="stat-number">1,000+</span>
+                        <span class="stat-label">Active Jobs</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5,000+</span>
+                        <span class="stat-label">Professionals</span>
+                    </div>
+                </div>
+                <button class="solution-btn">Browse Jobs</button>
+            </div>
+
+            <div class="solution-card">
+                <div class="solution-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <h3>HR Solutions</h3>
+                <p>Complete human resource management and consulting for apparel businesses</p>
+                <div class="solution-stats">
+                    <div class="stat">
+                        <span class="stat-number">Expert</span>
+                        <span class="stat-label">Consultants</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Custom</span>
+                        <span class="stat-label">Solutions</span>
+                    </div>
+                </div>
+                <button class="solution-btn">HR Services</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Suppliers -->
+<section class="featured-suppliers-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Featured Suppliers</h2>
+            <p class="section-subtitle">Discover top-rated suppliers trusted by leading apparel brands worldwide</p>
+        </div>
+        <div class="suppliers-grid">
+            <div class="supplier-card verified">
+                <div class="supplier-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20,6 9,17 4,12"/>
+                    </svg>
+                    Verified
+                </div>
+                <div class="supplier-logo">
+                    <img src="https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Premium Textiles Ltd" />
+                    <div class="supplier-overlay">
+                        <button class="quick-contact-btn">Quick Contact</button>
+                    </div>
+                </div>
+                <div class="supplier-info">
+                    <div class="supplier-header">
+                        <h3>Premium Textiles Ltd</h3>
+                        <div class="supplier-trust-score">9.5</div>
+                    </div>
+                    <p class="supplier-category">Premium Fabric Supplier</p>
+                    <div class="supplier-details">
+                        <div class="supplier-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Sri Lanka
+                        </div>
+                        <div class="supplier-specialties">
+                            <span class="specialty-tag">Cotton</span>
+                            <span class="specialty-tag">Linen</span>
+                            <span class="specialty-tag">Organic</span>
+                        </div>
+                    </div>
+                    <div class="supplier-rating">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <span class="rating-text">4.8 (124 reviews)</span>
+                    </div>
+                    <div class="supplier-actions">
+                        <button class="btn btn-primary-custom">View Profile</button>
+                        <button class="btn btn-ghost">Request Quote</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="supplier-card">
+                <div class="supplier-badge trending">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="23,6 13.5,15.5 8.5,10.5 1,18"/>
+                        <polyline points="17,6 23,6 23,12"/>
+                    </svg>
+                    Trending
+                </div>
+                <div class="supplier-logo">
+                    <img src="https://images.pexels.com/photos/3965545/pexels-photo-3965545.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Global Trims Co" />
+                    <div class="supplier-overlay">
+                        <button class="quick-contact-btn">Quick Contact</button>
+                    </div>
+                </div>
+                <div class="supplier-info">
+                    <div class="supplier-header">
+                        <h3>Global Trims Co</h3>
+                        <div class="supplier-trust-score">9.2</div>
+                    </div>
+                    <p class="supplier-category">Trims & Accessories Specialist</p>
+                    <div class="supplier-details">
+                        <div class="supplier-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Bangladesh
+                        </div>
+                        <div class="supplier-specialties">
+                            <span class="specialty-tag">Buttons</span>
+                            <span class="specialty-tag">Zippers</span>
+                            <span class="specialty-tag">Labels</span>
+                        </div>
+                    </div>
+                    <div class="supplier-rating">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <span class="rating-text">4.6 (89 reviews)</span>
+                    </div>
+                    <div class="supplier-actions">
+                        <button class="btn btn-primary-custom">View Profile</button>
+                        <button class="btn btn-ghost">Request Quote</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="supplier-card eco">
+                <div class="supplier-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    </svg>
+                    Eco-Friendly
+                </div>
+                <div class="supplier-logo">
+                    <img src="https://images.pexels.com/photos/4099235/pexels-photo-4099235.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="EcoPack Solutions" />
+                    <div class="supplier-overlay">
+                        <button class="quick-contact-btn">Quick Contact</button>
+                    </div>
+                </div>
+                <div class="supplier-info">
+                    <div class="supplier-header">
+                        <h3>EcoPackaging Solutions</h3>
+                        <div class="supplier-trust-score">9.8</div>
+                    </div>
+                    <p class="supplier-category">Sustainable Packaging Leader</p>
+                    <div class="supplier-details">
+                        <div class="supplier-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            India
+                        </div>
+                        <div class="supplier-specialties">
+                            <span class="specialty-tag">Biodegradable</span>
+                            <span class="specialty-tag">Recycled</span>
+                            <span class="specialty-tag">Custom</span>
+                        </div>
+                    </div>
+                    <div class="supplier-rating">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <span class="rating-text">4.9 (156 reviews)</span>
+                    </div>
+                    <div class="supplier-actions">
+                        <button class="btn btn-primary-custom">View Profile</button>
+                        <button class="btn btn-ghost">Request Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-section">
+            <button class="btn btn-primary-custom btn-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
+                Explore All Suppliers
+                <span class="supplier-count">2,500+ Verified Partners</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Latest Jobs -->
+<section class="jobs-section">
+    <div class="container">
+        <div class="jobs-header">
+            <h2 class="section-title">Latest Apparel Jobs</h2>
+            <p class="jobs-subtitle">Discover exciting career opportunities in the apparel industry</p>
+        </div>
+        
+        <div class="jobs-grid">
+            <div class="job-card featured">
+                <div class="job-badge">Featured</div>
+                <div class="job-header">
+                    <div class="job-title-section">
+                        <h3>Production Manager</h3>
+                        <div class="job-meta">
+                            <span class="job-type full-time">Full Time</span>
+                            <span class="job-posted">Posted 2 days ago</span>
+                        </div>
+                    </div>
+                    <div class="company-logo">
+                        <div class="company-logo-fallback">
+                            <span class="company-initials">MAS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="company-info">
+                    <p class="company-name">MAS Holdings</p>
+                    <div class="job-details">
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Colombo, Sri Lanka</span>
+                        </div>
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                            <span>LKR 80,000 - 120,000</span>
+                        </div>
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <span>5+ years experience</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="job-description">
+                    <p>Lead production operations and manage manufacturing teams in a dynamic apparel environment.</p>
+                </div>
+                
+                <div class="job-tags">
+                    <span class="tag primary">Management</span>
+                    <span class="tag">Garments</span>
+                    <span class="tag">Leadership</span>
+                </div>
+                
+                <div class="job-actions">
+                    <button class="btn btn-primary-custom btn-apply">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                        </svg>
+                        Apply Now
+                    </button>
+                    <button class="btn btn-ghost btn-save">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        Save
+                    </button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-title-section">
+                        <h3>Quality Controller</h3>
+                        <div class="job-meta">
+                            <span class="job-type full-time">Full Time</span>
+                            <span class="job-posted">Posted 1 week ago</span>
+                        </div>
+                    </div>
+                    <div class="company-logo">
+                        <div class="company-logo-fallback">
+                            <span class="company-initials">BX</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="company-info">
+                    <p class="company-name">Brandix Lanka Ltd</p>
+                    <div class="job-details">
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Gampaha, Sri Lanka</span>
+                        </div>
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                            <span>LKR 45,000 - 65,000</span>
+                        </div>
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <span>2+ years experience</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="job-description">
+                    <p>Ensure product quality standards and implement quality control procedures in manufacturing.</p>
+                </div>
+                
+                <div class="job-tags">
+                    <span class="tag">Quality</span>
+                    <span class="tag">Inspection</span>
+                    <span class="tag">Manufacturing</span>
+                </div>
+                
+                <div class="job-actions">
+                    <button class="btn btn-outline-custom btn-apply">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                        </svg>
+                        Apply Now
+                    </button>
+                    <button class="btn btn-ghost btn-save">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        Save
+                    </button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-title-section">
+                        <h3>Fashion Designer</h3>
+                        <div class="job-meta">
+                            <span class="job-type contract">Contract</span>
+                            <span class="job-posted">Posted 3 days ago</span>
+                        </div>
+                    </div>
+                    <div class="company-logo">
+                        <div class="company-logo-fallback">
+                            <span class="company-initials">OL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="company-info">
+                    <p class="company-name">Ocean Lanka Pvt Ltd</p>
+                    <div class="job-details">
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Ratmalana, Sri Lanka</span>
+                        </div>
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                            <span>LKR 60,000 - 90,000</span>
+                        </div>
+                        <div class="job-detail">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <span>3+ years experience</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="job-description">
+                    <p>Create innovative fashion designs and collaborate with production teams to bring concepts to life.</p>
+                </div>
+                
+                <div class="job-tags">
+                    <span class="tag creative">Design</span>
+                    <span class="tag">Creative</span>
+                    <span class="tag">Fashion</span>
+                </div>
+                
+                <div class="job-actions">
+                    <button class="btn btn-outline-custom btn-apply">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                        </svg>
+                        Apply Now
+                    </button>
+                    <button class="btn btn-ghost btn-save">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        Save
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="view-all-section">
+            <button class="btn btn-primary-custom btn-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                </svg>
+                View All Jobs
+                <span class="job-count">1,000+ Opportunities</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-choose-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Why Choose Apparel Dotz?</h2>
+            <p class="section-subtitle">Join thousands of businesses who trust us with their apparel solutions</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-item premium">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2z"/>
+                            <path d="M21 11h-4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2z"/>
+                            <path d="M12 2v20"/>
+                        </svg>
+                    </div>
+                    <div class="feature-number">01</div>
+                </div>
+                <div class="feature-content">
+                    <h3>One-Stop Platform</h3>
+                    <p>All apparel solutions in one place - from suppliers to manufacturing to jobs. Save time and streamline your business operations.</p>
+                    <ul class="feature-benefits">
+                        <li>✓ Integrated ecosystem</li>
+                        <li>✓ Single dashboard</li>
+                        <li>✓ Unified communication</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <div class="feature-number">02</div>
+                </div>
+                <div class="feature-content">
+                    <h3>Verified Network</h3>
+                    <p>All suppliers and service providers are verified for quality and reliability. Work with confidence knowing your partners are trustworthy.</p>
+                    <ul class="feature-benefits">
+                        <li>✓ Background checks</li>
+                        <li>✓ Quality certifications</li>
+                        <li>✓ Performance ratings</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                    </div>
+                    <div class="feature-number">03</div>
+                </div>
+                <div class="feature-content">
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock support to help you find the right solutions. Our expert team is always ready to assist you.</p>
+                    <ul class="feature-benefits">
+                        <li>✓ Live chat support</li>
+                        <li>✓ Expert consultations</li>
+                        <li>✓ Quick response time</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats-showcase">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">2,500+</div>
+                    <div class="stat-label">Verified Suppliers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Countries Covered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
