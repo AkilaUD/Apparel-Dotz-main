@@ -1,0 +1,22 @@
+# Keep the build context small and make sure host artefacts never leak into the image.
+node_modules
+dist
+dist-ssr
+.vite
+
+# Local environment overrides must not be baked into the image.
+.env
+.env.local
+.env.*.local
+
+# Editor and OS noise
+.vscode
+.idea
+*.swp
+.DS_Store
+Thumbs.db
+
+# Docs and container files are not needed to build the bundle
+README.md
+Dockerfile
+.dockerignore

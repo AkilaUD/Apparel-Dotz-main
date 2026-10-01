@@ -1,0 +1,48 @@
+{
+  "_README": [
+    "Template for production configuration. Copy to appsettings.Production.json locally (gitignored) or, preferably,",
+    "supply every value as an environment variable using the double-underscore syntax shown below.",
+    "",
+    "Environment variable mapping:",
+    "  ConnectionStrings__DefaultConnection",
+    "  Jwt__Key                 (SECRET, >= 32 bytes, openssl rand -base64 48)",
+    "  Jwt__Issuer",
+    "  Jwt__Audience",
+    "  Admin__Email",
+    "  Admin__Password          (SECRET)",
+    "  Cors__Origins__0, Cors__Origins__1, ...  (one array element per allowed browser origin)",
+    "",
+    "The application validates all of these at startup and refuses to boot if any are missing or invalid.",
+    "This is a template only: no real credential belongs in this file."
+  ],
+  "ConnectionStrings": {
+    "DefaultConnection": ""
+  },
+  "Jwt": {
+    "Key": "",
+    "Issuer": "ApparelDotz.Api",
+    "Audience": "ApparelDotz.Web",
+    "AccessTokenMinutes": 30,
+    "RefreshTokenDays": 7
+  },
+  "Cors": {
+    "Origins": []
+  },
+  "Admin": {
+    "Email": "",
+    "Password": ""
+  },
+  "Commerce": {
+    "FreeShippingThreshold": 150,
+    "FlatShippingRate": 12.5,
+    "Currency": "USD"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning",
+      "Microsoft.AspNetCore": "Warning",
+      "ApparelDotz": "Information"
+    }
+  },
+  "AllowedHosts": "*"
+}

@@ -1,0 +1,30 @@
+# Build output must never leak into the image: host bin/obj are Windows/Linux-specific and a
+# stale project.assets.json from a different SDK breaks the in-container restore.
+bin
+obj
+out
+
+# Local-only configuration. appsettings.Development.json holds the developer's LocalDB string and
+# user-secrets, and neither belongs in a container image.
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# Local database artefacts and logs
+*.mdf
+*.ldf
+*.log
+
+# Editor and OS noise
+.vs
+.vscode
+.idea
+*.user
+*.swp
+.DS_Store
+Thumbs.db
+
+# Docker files themselves are not needed inside the image
+Dockerfile
+.dockerignore
